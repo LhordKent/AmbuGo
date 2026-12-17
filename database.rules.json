@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "devices": {
+      "esp32_01": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "command": {
+          ".read": true,
+          ".validate": "newData.val() === 'ON' || newData.val() === 'OFF'"
+        },
+        "actualLedState": {
+          ".write": "newData.isBoolean()"
+        },
+        "status": {
+          ".write": "newData.val() === 'online'"
+        },
+        "lastUpdate": {
+          ".write": "newData.val() === now"
+        },
+        "trafficSignal": {
+          ".write": "newData.val() === 'RED - NORMAL TRAFFIC' || newData.val() === 'YELLOW - CLEARING INTERSECTION' || newData.val() === 'GREEN - EMERGENCY PRIORITY'"
+        }
+      }
+    }
+  }
+}

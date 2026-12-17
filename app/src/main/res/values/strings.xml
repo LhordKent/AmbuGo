@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AmbuGo</string>
+    <string name="led_requested_command">Requested: %1$s</string>
+    <string name="led_actual_state">Green light: %1$s</string>
+    <string name="led_device_status">Device: %1$s</string>
+</resources>

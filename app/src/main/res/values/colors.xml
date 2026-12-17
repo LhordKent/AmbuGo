@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_charcoal">#121212</color>
+    <color name="primary">#FF003C</color> <!-- Bright Crimson -->
+    <color name="primary_dark">#C2002E</color>
+    <color name="accent_active">#39FF14</color> <!-- Neon Green -->
+    <color name="warning_yellow">#FFCC33</color>
+    <color name="text_main">#FFFFFF</color>
+    <color name="text_sub">#B0B0B0</color>
+    <color name="input_bg">#1E1E1E</color>
+    <color name="surface_card">#1A1B1F</color>
+    <color name="surface_elevated">#24262B</color>
+    <color name="divider_dark">#34363D</color>
+    <color name="error_color">#CF6679</color>
+</resources>
